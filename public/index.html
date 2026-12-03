@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Alperen Önsel | Interactive CV</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f6f4ee;color:#202d29;font:16px/1.55 "DM Sans",system-ui,sans-serif}header,main,footer{max-width:1150px;margin:auto;padding:0 5%}header,footer{display:flex;align-items:center;justify-content:space-between;padding-top:22px;padding-bottom:22px;border-bottom:1px solid #bbbfaf}a{color:inherit;text-underline-offset:4px}.logo{background:#234c40;color:white;padding:6px 11px;font:24px Georgia,serif}main{display:grid;grid-template-columns:1.15fr 1fr;gap:6%;align-items:start;padding-top:52px}h1,h2{font:normal clamp(40px,5.5vw,76px)/1.06 Georgia,serif;letter-spacing:-.055em;margin:12px 0}h2{font-size:34px}h3{margin:2px 0 5px;font-size:18px}p{margin:8px 0 18px}.label,time{font:12px/1.6 "IBM Plex Mono",monospace;letter-spacing:.05em;color:#586455}.label{text-transform:uppercase}.role{font-size:20px}.section{border-top:1px solid #bbbfaf;margin:26px 0;padding-top:16px}.entry{margin:18px 0}.panel{background:#fff;border:1px solid #ccd0c4;border-radius:17px;overflow:hidden;position:sticky;top:20px;box-shadow:0 12px 30px #26372b0a}.panelhead{background:#214a3e;color:#fff;padding:24px}.panelhead h2{margin:0;font-size:32px}.panelhead p{color:#d6e4d8;margin:8px 0 0}.chat{padding:18px;height:250px;overflow:auto;display:flex;flex-direction:column;gap:10px}.bubble{padding:10px 14px;background:#eef2eb;border-radius:12px;max-width:92%;align-self:flex-start;overflow-wrap:anywhere;margin:0}.mine{align-self:flex-end;background:#244d40;color:white}.prompts,form{display:flex;gap:6px;padding:0 16px 14px}.prompts{flex-wrap:wrap}button,input{font:inherit}button{cursor:pointer;border:1px solid #bccbbd;background:white;border-radius:18px;padding:5px 11px;color:#244d40}.prompts button:hover{background:#edf3ea}input{min-width:0;width:100%;border:1px solid #abbbac;padding:10px;border-radius:9px}form button{border-radius:9px;background:#244d40;color:white}footer{border-top:1px solid #bbbfaf;border-bottom:0;font-size:13px} @media(max-width:760px){main{display:flex;flex-direction:column;gap:20px;padding-top:24px}.panel{position:static;width:100%;margin-bottom:30px}header{padding-block:12px}}
+</style>
+<header><span class="logo">AÖ</span><a href="#assistant">Ask about my CV ↓</a></header>
+<main><article><div class="label">Curriculum vitae</div><h1>Alperen Önsel</h1><p class="role">Management Information Systems student at Boğaziçi University.</p><p>I’m interested in how banks use data to understand risk. At Intertech, I worked with developers and testers to bring a chatbot into a mobile banking app.</p>
+<section class="section"><h2>Experience</h2><div class="entry"><time>Aug 2025 – Oct 2025</time><h3>Business Analyst Intern · Intertech</h3><p>Documented requirements for DenizBank’s mobile banking chatbot, took part in Scrum sprint planning, and helped integrate and test the chatbot with the mobile team.</p></div><div class="entry"><time>Jan 2024 – Feb 2024</time><h3>Finance Intern · Intertech</h3><p>Explored banking operations and how technology supports financial services during my first year at university.</p></div></section>
+<section class="section"><h2>Education</h2><time>2021 – 2027</time><h3>Boğaziçi University</h3><p>BSc in Management Information Systems</p></section><section class="section"><h2>Skills &amp; qualifications</h2><p>Python · SQL · Excel · Power BI · Data analysis</p><p>English B2 · IELTS 6.5 (2023)<br>SPK Level 3 licensing exams in progress (2 of 12 passed).</p></section></article>
+<aside class="panel" id="assistant"><div class="panelhead"><h2>CV assistant</h2><p>Ask a question about Alperen’s background.</p></div><div id="log" class="chat" role="log" aria-live="polite" aria-label="Conversation"><p class="bubble">Hi! I can help you explore Alperen’s CV. What would you like to know?</p></div><div class="prompts"><button>What did he do at Intertech?</button><button>Technical skills</button><button>Career goals</button></div><form><input aria-label="Your question" placeholder="Ask about Alperen…" maxlength="400" required><button>Send</button></form></aside></main><footer>Alperen Önsel <a href="https://www.linkedin.com/in/alperen-%C3%B6nsel-b69b9b239/">LinkedIn ↗</a></footer>
+<script>
+const topics = [
+  [/finance intern|first intern|2024|banking operations/, 'Alperen was a Finance Intern at Intertech from January to February 2024. He learned how technology supports banking operations and financial services.'],
+  [/business analyst|scrum|agile|chatbot|2025|denizbank|bankbot|project/, 'As a Business Analyst Intern at Intertech (August–October 2025), Alperen documented requirements for DenizBank’s mobile banking chatbot. He joined Scrum planning and helped the mobile, development and testing teams integrate and test it.'],
+  [/intern|intertech|experience|work|job|staj|çalış/, 'Alperen completed two internships at Intertech, a DenizBank subsidiary. He explored banking operations as a Finance Intern in early 2024 and worked on a mobile banking chatbot as a Business Analyst Intern in 2025.'],
+  [/ielts|english|language|ingilizce/, 'His CV lists English at B2 and an IELTS overall score of 6.5 in 2023.'],
+  [/spk|licen|certif|qualification/, 'Alperen is preparing for the SPK Level 3 licence and has passed 2 of the 12 exams. He also earned an IELTS overall score of 6.5 in 2023.'],
+  [/skill|python|sql|excel|power bi|tool|technolog|beceri|programming/, 'Alperen’s technical skills include Python, SQL, Microsoft Excel, Power BI and data analysis.'],
+  [/career|goal|risk|cfa|interest|future|hedef/, 'He wants to apply data analysis in financial risk assessment and monitoring. His goals include passing CFA Level I before graduation.'],
+  [/education|universit|studied|study|studies|studying|school|graduate|graduation|degree|major|bogazici|boğaziçi|eğitim/, 'Alperen is a fourth-year BSc student in Management Information Systems at Boğaziçi University. His CV lists 2021–2027.'],
+  [/contact|linkedin|reach/, 'You can reach Alperen through the LinkedIn link at the bottom of this page.'],
+  [/who|about|introduce|background|yourself/, 'Alperen is a Boğaziçi MIS student with experience in fintech and business analysis. His interests include data analysis and financial risk management.'],
+  [/^(hi|hello|hey|merhaba)\b/, 'Hello! Ask me about Alperen’s education, internships, skills or career goals.']
+];
+const field = document.querySelector('input');
+const log = document.querySelector('#log');
+function addMessage(text, mine) {
+  const message = document.createElement('p');
+  message.className = mine ? 'bubble mine' : 'bubble';
+  message.textContent = text;
+  log.append(message);
+  log.scrollTop = log.scrollHeight;
+}
+function ask(question) {
+  if (!question.trim()) return;
+  const match = topics.find(([pattern]) => pattern.test(question.toLowerCase()));
+  addMessage(question.trim(), true);
+  addMessage(match ? match[1] : 'I couldn’t match that question to an entry in the CV. Try “What did he study?”, “Which tools does he use?” or “What was his role on the chatbot project?”', false);
+  field.value = '';
+}
+document.querySelector('form').addEventListener('submit', event => {event.preventDefault(); ask(field.value); field.focus();});
+document.querySelectorAll('.prompts button').forEach(button => button.addEventListener('click', () => ask(button.textContent)));
+</script></html>
